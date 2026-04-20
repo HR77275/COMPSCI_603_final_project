@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and generated outputs
+*.log
+logs/
+results/*
+!results/.gitkeep
+
+# Data and large artifacts
+data/*
+!data/.gitkeep
+*.bag
+*.db3
+*.mp4
+*.avi
+*.mov
+*.zip
+*.tar
+*.tar.gz
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.*
+!.env.example
